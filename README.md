@@ -76,15 +76,15 @@ Dadas las restricciones de la API y la variabilidad de los datos, el desarrollo 
 
 1. **Clonar el Repositorio**
    
-   git clone [https://github.com/tu-usuario/nasa-explorer.git](https://github.com/tu-usuario/nasa-explorer.git)
-   cd nasa-explorer
+   git clone
 
-2. **Instalar Dependencias**
+
+3. **Instalar Dependencias**
 Instala todas las librerías necesarias (React, Tailwind, Recharts, Vitest, etc.):
 
     npm install
 
-3. **Lanzar en Modo Desarrollo**
+4. **Lanzar en Modo Desarrollo**
 Inicia el servidor local para ver la aplicación en tiempo real:
 
     npm run dev
